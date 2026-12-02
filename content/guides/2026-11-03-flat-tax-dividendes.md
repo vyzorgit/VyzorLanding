@@ -4,7 +4,7 @@ seo_title: "Flat tax dividendes 2026 : taux 31,4 %, calcul et exemple"
 description: "Flat tax dividendes en 2026 : PFU de 31,4 % (12,8 % + 18,6 %), calcul pas à pas, comparaison avec le barème et exemple chiffré de dirigeant de PME."
 slug: flat-tax-dividendes
 date: 2026-11-03
-updated: 2026-11-11
+updated: 2026-12-02
 category: Fiscalité
 keyword: "flat tax dividendes"
 tool: fiscal
@@ -24,9 +24,11 @@ faq:
   - q: "Le président de SAS paie-t-il des cotisations sociales sur ses dividendes ?"
     a: "Les dividendes supportent les prélèvements sociaux de 18,6 %. La règle d'intégration dans l'assiette des cotisations sociales au-delà de 10 % du capital vise les dirigeants affiliés au régime des travailleurs indépendants, comme le gérant majoritaire de SARL. Faites valider votre situation par votre expert-comptable."
   - q: "Faut-il se verser des dividendes avant le 31 décembre 2026 ?"
-    a: "Les dividendes sont imposés selon les règles de l'année où vous les percevez. Au 11 novembre 2026, aucune hausse de la flat tax n'est votée pour 2027 : l'Assemblée nationale a rejeté le projet de loi de finances pour 2027 en première lecture le 4 novembre 2026, et le Sénat doit se prononcer le 9 décembre 2026. Une distribution anticipée retire aussi de la trésorerie à l'entreprise : décidez-la au vu de vos besoins de financement, avec votre expert-comptable."
+    a: "Les dividendes sont imposés selon les règles de l'année où vous les percevez. Au 2 décembre 2026, aucune loi de finances pour 2027 n'est promulguée : le Sénat a adopté la première partie du projet le 29 novembre 2026 et doit voter sur l'ensemble le 9 décembre, avant la suite de la navette. Une distribution anticipée retire aussi de la trésorerie à l'entreprise : décidez-la au vu de vos besoins de financement, avec votre expert-comptable."
+  - q: "Une augmentation de la flat tax est-elle votée pour 2027 ?"
+    a: "Non, pas au 2 décembre 2026. Le projet de loi de finances pour 2027 est encore en discussion au Parlement ; tant qu'une loi n'est pas promulguée, la flat tax reste de 31,4 % (12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux)."
 sources:
-  - title: "impots.gouv.fr — Les revenus mobiliers (mise à jour du 08/04/2026, consultée le 03/11/2026)"
+  - title: "impots.gouv.fr — Les revenus mobiliers (mise à jour du 08/04/2026, consultée le 02/12/2026)"
     url: "https://www.impots.gouv.fr/particulier/les-revenus-mobiliers"
   - title: "impots.gouv.fr — J'ai des valeurs mobilières, comment sont-elles imposées ? (mise à jour du 20/03/2026, consultée le 03/11/2026)"
     url: "https://www.impots.gouv.fr/particulier/questions/jai-des-valeurs-mobilieres-comment-sont-elles-imposees"
@@ -44,9 +46,13 @@ sources:
     url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/9759"
   - title: "Sénat — Calendrier d'examen du projet de loi de finances pour 2027 en séance publique (document du 3 novembre 2026, consulté le 11/11/2026)"
     url: "https://www.senat.fr/ordre-du-jour/files/02_Calendrier_budgetaire_PLF2027_20261029.pdf"
+  - title: "Sénat — Scrutin n° 209 sur l'ensemble de la première partie du projet de loi de finances pour 2027 (séance du 29 novembre 2026, consulté le 02/12/2026)"
+    url: "https://www.senat.fr/scrutin-public/2026/scr2026-209.html"
+  - title: "Sénat — Calendrier de la discussion du projet de loi de finances pour 2027 (document du 3 novembre 2026, consulté le 02/12/2026)"
+    url: "https://www.senat.fr/ordre-du-jour/files/Calendrier_budgetaire_2027.pdf"
 ---
 
-Votre société a dégagé un bénéfice, l'impôt sur les sociétés est payé, et vous vous demandez ce qu'il vous restera réellement si vous vous versez des dividendes. La réponse tient en un taux : la flat tax sur les dividendes est de 31,4 % en 2026. Ce guide explique ce taux, le calcul du net, le choix du barème et ce que change le débat budgétaire pour 2027, avec un exemple chiffré de PME.
+Votre société a dégagé un bénéfice, l'impôt sur les sociétés est payé, et vous vous demandez ce qu'il vous restera réellement si vous vous versez des dividendes. La réponse tient en un taux : la flat tax sur les dividendes est de 31,4 % en 2026. Ce guide explique ce taux, le calcul du net, le choix du barème et l'état du budget 2027 au 2 décembre 2026, avec un exemple chiffré de PME.
 
 ## Qu'est-ce que la flat tax sur les dividendes ?
 
@@ -138,25 +144,25 @@ Avec un capital social de 10 000 €, sans prime d'émission ni compte courant, 
 
 ## La flat tax sur les dividendes change-t-elle en 2027 ?
 
-*Mise à jour du 11 novembre 2026.* Des amendements alourdissant la fiscalité des revenus du capital ont été débattus à l'Assemblée nationale. Le 4 novembre 2026, celle-ci a rejeté la première partie du projet de loi de finances pour 2027 par 458 voix contre 0 (scrutin public n° 9759) : le projet est considéré comme rejeté en première lecture, et aucune disposition de ce débat n'est devenue une loi.
+*Mise à jour du 2 décembre 2026.* Le projet de loi de finances pour 2027 a été rejeté en première lecture par l'Assemblée nationale le 4 novembre 2026 (scrutin public n° 9759). Le Sénat l'examine depuis le 20 novembre et a adopté l'ensemble de la première partie, celle des recettes, le 29 novembre 2026, par 194 voix contre 119 (scrutin public n° 209).
 
-| Étape | Date |
-|---|---|
-| Rejet en première lecture à l'Assemblée nationale | 4 novembre 2026 |
-| Discussion générale au Sénat | 20 novembre 2026 |
-| Vote du Sénat sur la première partie (recettes) | 28 novembre 2026, éventuellement 29 novembre |
-| Vote du Sénat sur l'ensemble du projet | 9 décembre 2026 |
+| Étape | Date | Situation au 2 décembre 2026 |
+|---|---|---|
+| Rejet en première lecture à l'Assemblée nationale | 4 novembre 2026 | Fait |
+| Adoption de la première partie (recettes) par le Sénat | 29 novembre 2026 | Fait |
+| Vote du Sénat sur l'ensemble du projet | 9 décembre 2026 | Prévu |
+| Texte définitif et promulgation | Non fixé | À venir |
 
-La flat tax reste donc de 31,4 % en l'état du droit. Une mesure peut réapparaître au Sénat ou dans la suite de la navette, mais rien n'est acquis avant la promulgation d'une loi de finances. Ce guide sera mis à jour à son adoption.
+### Une augmentation de la flat tax est-elle votée ?
+
+Non. Un vote du Sénat n'est pas une loi : le texte doit encore être adopté dans son ensemble, puis la navette entre les deux assemblées doit aboutir à un texte définitif. En l'état du droit au 2 décembre 2026, la flat tax reste de 31,4 %. Ce guide sera mis à jour à la promulgation de la loi de finances.
+
+### Faut-il distribuer avant le 31 décembre 2026 ?
+
+Avancer une distribution n'a de sens que si une hausse visant les dividendes perçus en 2027 est votée. D'ici là, décidez selon trois critères stables : le besoin de trésorerie de l'entreprise, votre tranche d'imposition et l'équilibre entre salaire et dividendes. Pour Ateliers Morel, verser 60 000 € en décembre plutôt qu'en janvier ne change rien à la flat tax de 18 840 € aux taux actuels, mais retire le cash de l'entreprise un mois plus tôt.
 
 ## Salaire ou dividendes : comment arbitrer ?
 
-Un salaire de dirigeant est déductible du résultat imposable de la société et ouvre des droits sociaux, notamment pour la retraite, mais il supporte des cotisations. Un dividende ne réduit pas l'IS et, chez un président de SAS, il n'ouvre pas de droits sociaux. La bonne répartition dépend de votre statut, de votre tranche d'imposition, du bénéfice et de vos besoins de protection sociale.
-
-Trois vérifications avant toute distribution de fin d'année :
-
-1. **La trésorerie** : le dividende sort en cash, souvent en même temps que le dernier acompte d'IS.
-2. **Le calendrier** : les dividendes sont imposés selon les règles de l'année où vous les percevez (voir la section précédente pour 2027).
-3. **La dispense d'acompte, avant le 30 novembre 2026** : si votre revenu fiscal de référence de 2025 est inférieur à 50 000 € (personne seule) ou 75 000 € (couple marié ou pacsé), vous pouvez demander à ne pas subir la retenue de 12,8 % sur les dividendes versés en 2027, par une attestation sur l'honneur remise à l'établissement qui les verse. La dispense ne concerne pas les prélèvements sociaux.
+Un salaire de dirigeant est déductible du résultat imposable et ouvre des droits sociaux, mais supporte des cotisations. Un dividende ne réduit pas l'IS et, chez un président de SAS, n'ouvre pas de droits sociaux. Notre guide [salaire ou dividendes](/guides/salaire-ou-dividendes) détaille l'arbitrage.
 
 Le simulateur fiscal gratuit de Vyzor compare, à partir de votre chiffre d'affaires, de vos charges et de votre rémunération, l'IS, l'impôt sur le revenu et les cotisations selon le statut (SAS/SASU, SARL/EURL, micro-entreprise) : un premier repère sur vos chiffres avant d'en parler à votre expert-comptable.
