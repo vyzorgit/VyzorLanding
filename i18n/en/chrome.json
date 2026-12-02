@@ -787,7 +787,6 @@
   "Ce que rapportent vos campagnes.": "What your campaigns bring in.",
   "Ce que vos clients vous disent.": "What your customers tell you.",
   "Comptabilité, banque, ventes, paiements : votre équipe financière lit les outils que vous utilisez déjà et les croise pour une seule lecture de vos chiffres. Rien n'est jamais modifié dans vos logiciels.": "Accounting, banking, sales, payments: your finance team reads the tools you already use and cross-checks them for a single view of your numbers. Nothing is ever changed in your software.",
-  "Deux options, sans aucune re-saisie. Par connecteur, avec Pennylane, et sur demande plus de 50 autres logiciels : MyUnisoft, Odoo, ACD, Qonto, Stripe, HubSpot, Shopify… Ou par import de fichiers depuis votre espace Documents : FEC, Excel (.xlsx, .csv) ou PDF de liasse fiscale. Les données sont ensuite structurées automatiquement.": "Two options, with no re-keying. Through a connector, with Pennylane, and on request more than 50 other tools: MyUnisoft, Odoo, ACD, Qonto, Stripe, HubSpot, Shopify… Or by importing files from your Documents space: FEC, Excel (.xlsx, .csv) or a tax return PDF. The data is then structured automatically.",
   "Facturation": "Invoicing",
   "Le temps de vos équipes, pour la marge de chaque projet.": "Your team's time, for the margin on every project.",
   "Marketing": "Marketing",
@@ -819,5 +818,10 @@
   "Ce que vous obtenez": "What you get",
   "En France.": "In France.",
   "Plus de 50 logiciels.": "More than 50 tools.",
-  "Vos données, protégées.": "Your data, protected."
+  "Vos données, protégées.": "Your data, protected.",
+  "Alertes": "Alerts",
+  "Vos alertes, là où travaille votre équipe.": "Your alerts, where your team works.",
+  "Slack": "Slack",
+  "Microsoft Teams": "Microsoft Teams",
+  "Deux options, sans aucune re-saisie. Par connecteur : Pennylane, ACD, HubSpot, Pipedrive, Salesforce, Stripe ou Outlook, et sur demande plus de 40 autres logiciels (MyUnisoft, Odoo, Qonto, Shopify…). Ou par import de fichiers depuis votre espace Documents : FEC, Excel (.xlsx, .csv) ou PDF de liasse fiscale. Les données sont ensuite structurées automatiquement.": "Two options, with no re-keying. Through a connector: Pennylane, ACD, HubSpot, Pipedrive, Salesforce, Stripe or Outlook, and on request more than 40 other tools (MyUnisoft, Odoo, Qonto, Shopify…). Or by importing files from your Documents space: FEC, Excel (.xlsx, .csv) or a tax return PDF. The data is then structured automatically."
 }

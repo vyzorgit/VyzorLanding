@@ -166,22 +166,23 @@ const VztStatus = ({ s }) => {
   return <span className={"vzt-badge " + m[0]}><span className="dot" aria-hidden="true" />{m[1]}</span>;
 };
 
-// Liste relevée dans le code de l'application (branche main, 27/11/2026 : connecteurs et
-// drapeaux de visibilité). Deux statuts seulement : « Disponible » (ouvert à tous) ou « Sur demande »
+// Liste relevée dans le code de l'application (branche main, 27/11/2026) ; statuts « Disponible »
+// fixés par Antoine le 02/12/2026. Deux statuts seulement : « Disponible » (ouvert à tous) ou « Sur demande »
 // (activé société par société).
 const VZT_INTEGRATIONS = [
-  { cat: "Comptabilité", icon: "doc", lead: "La source principale : vos écritures, lues sans ressaisie.", tools: [{ n: "Pennylane", s: "on", href: "/pennylane" }, { n: "MyUnisoft", s: "ask" }, { n: "Odoo", s: "ask" }, { n: "ACD", s: "ask" }, { n: "Cegid Loop", s: "ask" }] },
-  { cat: "Fichiers, tous logiciels", icon: "file", lead: "Pas de connecteur ? Un export suffit.", tools: [{ n: "FEC", s: "on" }, { n: "Liasse fiscale PDF", s: "on" }, { n: "Excel et CSV", s: "on" }] },
-  { cat: "Banque", icon: "card", lead: "Vos soldes et vos mouvements, au jour le jour.", tools: [{ n: "Qonto", s: "ask" }, { n: "Bridge, toutes vos banques", s: "ask" }] },
+  { cat: "Comptabilité", icon: "doc", lead: "La source principale : vos écritures, lues sans ressaisie.", tools: [{ n: "Pennylane", s: "on", href: "/pennylane" }, { n: "MyUnisoft", s: "ask" }, { n: "Odoo", s: "ask" }, { n: "ACD", s: "on" }, { n: "Cegid Loop", s: "ask" }] },
+  { cat: "Fichiers, tous logiciels", icon: "file", lead: "Pas de connecteur ? Un export suffit.", tools: [{ n: "FEC", s: "on" }, { n: "Liasse fiscale PDF", s: "ask" }, { n: "Excel et CSV", s: "on" }] },
+  { cat: "Banque", icon: "card", lead: "Vos soldes et vos mouvements, au jour le jour.", tools: [{ n: "Pennylane", s: "on", href: "/pennylane" }, { n: "Qonto", s: "ask" }, { n: "Bridge, toutes vos banques", s: "ask" }] },
   { cat: "Facturation", icon: "doc", lead: "Ce qu'on vous doit, avant même la comptabilité.", tools: [{ n: "Axonaut", s: "ask" }, { n: "Sellsy", s: "ask" }, { n: "Abby", s: "ask" }, { n: "Evoliz", s: "ask" }, { n: "Henrri", s: "ask" }, { n: "VosFactures", s: "ask" }] },
-  { cat: "Suivi commercial", icon: "layers", lead: "Vos affaires en cours, votre chiffre d'affaires à venir.", tools: [{ n: "HubSpot", s: "ask" }, { n: "Pipedrive", s: "ask" }, { n: "Salesforce", s: "ask" }, { n: "Zoho CRM", s: "ask" }, { n: "GoHighLevel", s: "ask" }, { n: "noCRM.io", s: "ask" }, { n: "folk", s: "ask" }] },
-  { cat: "Paiements", icon: "card", lead: "Vos encaissements, dès qu'ils tombent.", tools: [{ n: "Stripe", s: "ask" }, { n: "GoCardless", s: "ask" }, { n: "Mollie", s: "ask" }, { n: "SumUp", s: "ask" }, { n: "PayPal", s: "ask" }, { n: "Stancer", s: "ask" }] },
+  { cat: "Suivi commercial", icon: "layers", lead: "Vos affaires en cours, votre chiffre d'affaires à venir.", tools: [{ n: "HubSpot", s: "on" }, { n: "Pipedrive", s: "on" }, { n: "Salesforce", s: "on" }, { n: "Zoho CRM", s: "ask" }, { n: "GoHighLevel", s: "on" }, { n: "noCRM.io", s: "ask" }, { n: "folk", s: "ask" }] },
+  { cat: "Paiements", icon: "card", lead: "Vos encaissements, dès qu'ils tombent.", tools: [{ n: "Stripe", s: "on" }, { n: "GoCardless", s: "ask" }, { n: "Mollie", s: "ask" }, { n: "SumUp", s: "ask" }, { n: "PayPal", s: "ask" }, { n: "Stancer", s: "ask" }] },
   { cat: "Caisse et vente en ligne", icon: "card", lead: "Vos ventes et votre marge, produit par produit.", tools: [{ n: "Shopify", s: "ask" }, { n: "WooCommerce", s: "ask" }, { n: "PrestaShop", s: "ask" }, { n: "Wix", s: "ask" }, { n: "Square", s: "ask" }, { n: "Zettle", s: "ask" }, { n: "Hiboutik", s: "ask" }] },
   { cat: "Temps passé", icon: "layers", lead: "Le temps de vos équipes, pour la marge de chaque projet.", tools: [{ n: "Lucca", s: "ask" }, { n: "Toggl", s: "ask" }, { n: "Harvest", s: "ask" }, { n: "ClickUp", s: "ask" }] },
   { cat: "Marketing", icon: "mail", lead: "Ce que rapportent vos campagnes.", tools: [{ n: "Brevo", s: "ask" }, { n: "Mailchimp", s: "ask" }, { n: "Klaviyo", s: "ask" }, { n: "ActiveCampaign", s: "ask" }, { n: "Sarbacane", s: "ask" }, { n: "Mailjet", s: "ask" }] },
   { cat: "Site et visibilité", icon: "layers", lead: "Votre trafic, rapproché de vos ventes.", tools: [{ n: "Google Analytics", s: "ask" }, { n: "Google Search Console", s: "ask" }, { n: "Google Business Profile", s: "ask" }, { n: "Plausible", s: "ask" }, { n: "Matomo", s: "ask" }] },
   { cat: "Relation client", icon: "mail", lead: "Ce que vos clients vous disent.", tools: [{ n: "Intercom", s: "ask" }, { n: "Crisp", s: "ask" }, { n: "Freshdesk", s: "ask" }, { n: "Ringover", s: "ask" }] },
-  { cat: "Messagerie et documents", icon: "mail", lead: "Vos e-mails envoyés depuis votre adresse, vos documents au même endroit.", tools: [{ n: "Gmail", s: "on" }, { n: "Outlook", s: "ask" }, { n: "Notion", s: "ask" }, { n: "Yousign", s: "ask" }] },
+  { cat: "Messagerie et documents", icon: "mail", lead: "Vos e-mails envoyés depuis votre adresse, vos documents au même endroit.", tools: [{ n: "Gmail", s: "ask" }, { n: "Outlook", s: "on" }, { n: "Notion", s: "ask" }, { n: "Yousign", s: "ask" }] },
+  { cat: "Alertes", icon: "mail", lead: "Vos alertes, là où travaille votre équipe.", tools: [{ n: "Slack", s: "on" }, { n: "Microsoft Teams", s: "on" }] },
 ];
 const VZT_INTEGRATIONS_COUNT = VZT_INTEGRATIONS.reduce((n, g) => n + g.tools.length, 0);
 
