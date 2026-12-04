@@ -136,10 +136,10 @@ const MentionsLegales = () => (
       </P>
       <Sub>Hébergement de l'application et des données</Sub>
       <P>
-        L'application VYZOR (espace client) et les données qu'elle traite sont hébergées
-        par Google Cloud EMEA Limited (services Firebase), 70 Sir John Rogerson's Quay, Dublin 2, Irlande —
-        téléphone <Todo>À REMPLIR</Todo> — serveurs situés dans l'Union européenne.
-        {" "}<Todo>À CONFIRMER : Supabase, Inc. (base PostgreSQL) selon l'état de la production ; si utilisé, adresse et région</Todo>.
+        L'application VYZOR (espace client) et les données qu'elle traite sont hébergées à Paris (France) : base de
+        données, authentification et fichiers chez Supabase, Inc. (infrastructure Amazon Web Services, région
+        eu-west-3), fonctions serveur chez Vercel, Inc. (région Paris).{" "}
+        <Todo>À REMPLIR : adresse et téléphone de l'hébergeur de la base de données</Todo>.
       </P>
       <Sub>Contact</Sub>
       <P>
