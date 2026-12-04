@@ -1,0 +1,5 @@
+Contact: mailto:admin@vyzor.fr
+Expires: 2027-12-04T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://www.vyzor.fr/.well-known/security.txt
+Policy: https://www.vyzor.fr/securite
