@@ -252,7 +252,7 @@ const IntegrationsPageBody = ({ gold, muted }) => (
 
 // —— /securite ——
 const VZT_SEC_FAQ = [
-  ["Vyzor peut-il modifier ma comptabilité ou faire un virement ?", "Non. Tous les accès sont en lecture seule : Vyzor lit vos données pour les analyser, il n'écrit, ne modifie et ne supprime rien dans vos logiciels, et ne peut déclencher aucun paiement."],
+  ["Vyzor peut-il modifier ma comptabilité ou faire un virement ?", "Non. Vyzor lit vos logiciels comptables, bancaires et de gestion en lecture seule : il n'y écrit, ne modifie et ne supprime rien, et ne peut déclencher aucun paiement. Seuls vos envois, faits à votre demande (e-mail depuis votre messagerie, message Slack), demandent un droit d'envoi."],
   ["Où sont stockées mes données ?", "L'application tourne à Paris et la base de données est hébergée à Paris. La liste complète des sous-traitants et de leurs pays figure dans notre politique de confidentialité."],
   ["Mes données servent-elles à entraîner l'IA ?", "Non. Vos chiffres ne servent jamais à entraîner des modèles. Avant d'être transmis à l'IA, le nom de votre entreprise et ceux des personnes sont remplacés par des libellés anonymes."],
   ["Un autre client de Vyzor peut-il voir mes chiffres ?", "Non. Chaque donnée est rattachée à une société et la base de données elle-même refuse toute lecture hors de votre périmètre, en plus des contrôles faits par l'application."],
@@ -263,7 +263,7 @@ const VZT_SEC_FAQ = [
 const SecurityPageBody = ({ gold, muted }) => {
   const badges = [
     ["globe", "Hébergé en France", "Application, base de données et fichiers, à Paris."],
-    ["eye", "Lecture seule", "Aucune écriture, aucun virement possible."],
+    ["eye", "Lecture seule", "Vos logiciels comptables et bancaires ne sont jamais modifiés. Aucun virement possible."],
     ["key", "Chiffrement AES-256", "Vos accès aux logiciels connectés, chiffrés."],
     ["layers", "Isolation par société", "Imposée par la base de données elle-même."],
   ];
@@ -275,7 +275,7 @@ const SecurityPageBody = ({ gold, muted }) => {
   ];
   const blocks = [
     { icon: "lock", t: "Chiffrement", pts: [
-      "Toutes les connexions passent en HTTPS, avec HSTS préchargé dans les navigateurs.",
+      "Toutes les connexions passent en HTTPS, avec HSTS activé : les navigateurs refusent les connexions non chiffrées.",
       "Les accès à vos logiciels (jetons, clés) sont chiffrés en AES-256-GCM, avec une clé conservée hors de la base.",
       "La connexion entre l'application et la base de données est chiffrée et son certificat vérifié.",
     ] },
@@ -296,11 +296,11 @@ const SecurityPageBody = ({ gold, muted }) => {
     ] },
     { icon: "shield", t: "RGPD et conservation", pts: [
       "Export de vos données et suppression de votre compte, à tout moment, depuis l'application.",
-      "Les comptes inactifs sont supprimés au bout de 3 ans ; des purges automatiques appliquent nos durées de conservation.",
+      "Des purges automatiques appliquent nos durées de conservation, et vous gardez la main sur vos données à tout moment.",
       "Vos chiffres ne sont ni revendus, ni partagés, ni utilisés pour entraîner des modèles.",
     ] },
     { icon: "eye", t: "Connexions en lecture seule", pts: [
-      "Les autorisations demandées à vos logiciels sont limitées à la lecture.",
+      "Les autorisations demandées à vos logiciels comptables, bancaires et de gestion sont limitées à la lecture. Les seuls droits d'écriture servent à vos envois, à votre demande : e-mail, agenda, message Slack.",
       "Vous coupez une connexion d'un clic, depuis Vyzor ou depuis votre logiciel : l'accès s'arrête immédiatement.",
     ] },
   ];
