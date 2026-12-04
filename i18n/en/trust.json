@@ -87,7 +87,6 @@
   "L'IA ne reçoit que les indicateurs utiles à votre question, jamais vos écritures brutes ni les données d'un autre dossier.": "The AI only receives the indicators relevant to your question, never your raw ledger entries or data from another client file.",
   "La base de données applique elle-même le cloisonnement (sécurité au niveau des lignes), et l'application tourne avec un rôle qui ne peut pas le contourner.": "The database itself enforces the separation (row-level security), and the application runs with a role that cannot bypass it.",
   "La connexion entre l'application et la base de données est chiffrée et son certificat vérifié.": "The connection between the application and the database is encrypted and its certificate verified.",
-  "La liste complète des sous-traitants (envoi d'e-mails, lecture des PDF, connecteurs) et leurs pays :": "The full list of subprocessors (email delivery, PDF reading, connectors) and their countries:",
   "La source principale : vos écritures, lues sans ressaisie.": "The main source: your ledger entries, read with no re-keying.",
   "Le FEC fonctionne avec tous les logiciels comptables. Pour le reste, dites-nous ce que vous utilisez : les prochains connecteurs suivent les demandes des utilisateurs de la bêta.": "The FEC works with every accounting software. For everything else, tell us what you use: upcoming connectors follow requests from beta users.",
   "Le fichier légal que tout logiciel comptable français sait exporter.": "The legal file every French accounting software can export.",
@@ -162,5 +161,15 @@
   "Vous coupez une connexion d'un clic, depuis Vyzor ou depuis votre logiciel : l'accès s'arrête immédiatement.": "Cut off a connection in one click, from Vyzor or from your software: access stops immediately.",
   "Vyzor lit des données sensibles : votre comptabilité, votre trésorerie, vos clients. Voici précisément où elles sont, comment elles sont protégées et ce que l'IA en voit.": "Vyzor reads sensitive data: your books, your cash, your customers. Here is exactly where it lives, how it is protected and what the AI sees of it.",
   "Vyzor lit la comptabilité que votre cabinet tient déjà, avec vos comptes bancaires via Pennylane, puis la croise avec vos ventes et vos encaissements. Toujours en lecture seule : Vyzor n'écrit jamais dans vos logiciels.": "Vyzor reads the books your accounting firm already keeps, along with your bank accounts via Pennylane, then cross-references them with your sales and incoming payments. Always read-only: Vyzor never writes to your software.",
-  "Vyzor peut-il modifier ma comptabilité ou faire un virement ?": "Can Vyzor change my books or make a transfer?"
+  "Vyzor peut-il modifier ma comptabilité ou faire un virement ?": "Can Vyzor change my books or make a transfer?",
+  "E-mails envoyés par Vyzor": "E-mails sent by Vyzor",
+  "Irlande (Union européenne)": "Ireland (European Union)",
+  "Mesure d'usage du produit": "Product usage measurement",
+  "Union européenne": "European Union",
+  "Journaux techniques": "Technical logs",
+  "Francfort (Allemagne)": "Frankfurt (Germany)",
+  "Liste revue pour la dernière fois le 4 décembre 2026. La liste complète des sous-traitants (envoi d'e-mails, lecture des PDF, connecteurs) et leurs pays :": "List last reviewed on 4 December 2026. The full list of sub-processors (e-mail sending, PDF reading, connectors) and their countries:",
+  "Resend": "Resend",
+  "PostHog": "PostHog",
+  "Axiom": "Axiom"
 }

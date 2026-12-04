@@ -272,6 +272,9 @@ const SecurityPageBody = ({ gold, muted }) => {
     ["Base de données et comptes", "Supabase, sur AWS", "Paris (France)"],
     ["Fichiers importés", "Supabase, sur AWS", "Paris (France)"],
     ["Assistant IA", "Agnostique du modèle (LLM)", "Données pseudonymisées avant envoi"],
+    ["E-mails envoyés par Vyzor", "Resend", "Irlande (Union européenne)"],
+    ["Mesure d'usage du produit", "PostHog", "Union européenne"],
+    ["Journaux techniques", "Axiom", "Francfort (Allemagne)"],
   ];
   const blocks = [
     { icon: "lock", t: "Chiffrement", pts: [
@@ -338,7 +341,7 @@ const SecurityPageBody = ({ gold, muted }) => {
             ))}
           </div>
           <p style={{ margin: "16px 0 0", fontSize: 14, lineHeight: 1.6, color: muted }}>
-            La liste complète des sous-traitants (envoi d'e-mails, lecture des PDF, connecteurs) et leurs pays : <a className="vzt-link" href="/confidentialite">politique de confidentialité <span aria-hidden="true">→</span></a>
+            Liste revue pour la dernière fois le 4 décembre 2026. La liste complète des sous-traitants (envoi d'e-mails, lecture des PDF, connecteurs) et leurs pays : <a className="vzt-link" href="/confidentialite">politique de confidentialité <span aria-hidden="true">→</span></a>
           </p>
           <style>{`@media (max-width: 640px) { .vzt-where { grid-template-columns: 1fr !important; gap: 4px !important; } }`}</style>
         </section>
