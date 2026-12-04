@@ -1,9 +1,10 @@
 ---
-title: "Calcul de fonds de roulement : formule, exemple de PME et lien avec le BFR"
-seo_title: "Calcul de fonds de roulement : formule et exemple de PME"
-description: "Calcul de fonds de roulement pas à pas : les deux formules, un exemple chiffré de PME, le lien avec le BFR et la trésorerie, et que faire s'il est négatif."
+title: "Calcul de fonds de roulement : définition, formule, exemple de PME et lien avec le BFR"
+seo_title: "Calcul de fonds de roulement : définition, formule, exemple"
+description: "Calcul de fonds de roulement pas à pas : définition du fonds de roulement, les deux formules, un exemple chiffré de PME et le lien avec le BFR."
 slug: calcul-de-fonds-de-roulement
 date: 2026-11-14
+updated: 2026-12-04
 category: Lecture des comptes
 keyword: "calcul de fonds de roulement"
 tool: bfr
@@ -14,8 +15,8 @@ essentiel:
   - "Un fonds de roulement s'apprécie toujours face au BFR : il n'existe pas de bon montant universel, mais un fonds de roulement inférieur au BFR oblige l'entreprise à financer son exploitation par des concours bancaires courts."
   - "Payer un investissement durable avec la trésorerie, sans emprunt, réduit le fonds de roulement du montant de l'investissement : dans l'exemple de ce guide, une machine de 150 000 € payée comptant fait passer la trésorerie nette de 60 000 € à −90 000 €."
 faq:
-  - q: "Quelle est la formule du fonds de roulement ?"
-    a: "Fonds de roulement = ressources stables − actif immobilisé net, soit capitaux propres + provisions pour risques et charges + dettes financières à long terme − immobilisations nettes. La formule par le bas, actif circulant − dettes à court terme, donne le même résultat."
+  - q: "Quelle est la définition du fonds de roulement et sa formule ?"
+    a: "Le fonds de roulement est l'excédent des ressources stables sur les immobilisations : ce qui reste des financements longs une fois les investissements payés. Formule : fonds de roulement = ressources stables − actif immobilisé net, soit capitaux propres + provisions pour risques et charges + dettes financières à long terme − immobilisations nettes. La formule par le bas, actif circulant − dettes à court terme, donne le même résultat."
   - q: "Quelle différence entre fonds de roulement et BFR ?"
     a: "Le fonds de roulement est une ressource : ce que les financements longs laissent disponible après les investissements. Le BFR est un besoin : l'argent bloqué par l'exploitation (stocks, créances clients, moins dettes fournisseurs, fiscales et sociales). La différence entre les deux est la trésorerie nette."
   - q: "Un fonds de roulement négatif est-il grave ?"
@@ -29,11 +30,11 @@ sources:
     url: "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement-bfr"
 ---
 
-Votre entreprise est rentable, votre carnet de commandes est plein, et pourtant la banque vous parle de « fonds de roulement insuffisant ». Le calcul de fonds de roulement répond à une question simple : vos financements longs suffisent-ils à payer vos investissements, avec un reste pour faire tourner l'exploitation ? Ce guide donne les deux formules, un exemple complet de PME, et la manière de s'en servir pour décider d'un investissement.
+Votre entreprise est rentable, votre carnet de commandes est plein, et pourtant la banque vous parle de « fonds de roulement insuffisant ». Le calcul de fonds de roulement répond à une question simple : vos financements longs suffisent-ils à payer vos investissements, avec un reste pour faire tourner l'exploitation ? Par définition, le fonds de roulement est justement ce reste. Ce guide donne la définition du fonds de roulement, les deux formules, un exemple complet de PME, et la manière de s'en servir pour décider d'un investissement.
 
-## Qu'est-ce que le fonds de roulement ?
+## Fonds de roulement : quelle définition retenir ?
 
-Le fonds de roulement est la part des ressources stables de l'entreprise qui reste disponible une fois les immobilisations financées. On parle aussi de fonds de roulement net global (FRNG).
+Définition du fonds de roulement en une phrase : c'est la part des ressources stables de l'entreprise qui reste disponible une fois les immobilisations financées. On parle aussi de fonds de roulement net global (FRNG). Le même terme désigne, en copropriété, une avance de trésorerie versée au syndic : ce guide traite uniquement du fonds de roulement d'une entreprise.
 
 Les ressources stables sont celles dont l'entreprise dispose durablement : capitaux propres (capital, réserves, résultat de l'exercice), provisions pour risques et charges, dettes financières à moyen et long terme. Les emplois stables sont les immobilisations : bâtiments, machines, véhicules, logiciels, fonds de commerce.
 
