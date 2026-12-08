@@ -4,6 +4,7 @@ seo_title: "Plan de trésorerie : méthode, exemple chiffré et scénarios"
 description: "Plan de trésorerie pas à pas : rubriques, méthode sur 13 semaines puis 12 mois, exemple chiffré d'une PME et scénarios pour anticiper un creux de trésorerie."
 slug: plan-de-tresorerie
 date: 2026-11-07
+updated: 2026-12-08
 category: Trésorerie
 keyword: "plan de trésorerie"
 tool: bfr
@@ -22,6 +23,12 @@ faq:
   - q: "À quelle fréquence mettre à jour son plan de trésorerie ?"
     a: "Chaque semaine pour le plan à treize semaines, chaque mois pour le plan à douze mois. À chaque mise à jour, on remplace les prévisions passées par le réel du relevé bancaire et on note les écarts : ce sont eux qui rendent les prévisions suivantes plus justes."
 sources:
+  - title: "impots.gouv.fr — Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (publié le 22/09/2026, modifié le 23/09/2026)"
+    url: "https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027"
+  - title: "entreprendre.service-public.gouv.fr — Suppression du régime simplifié de TVA : point d'étape (A19171, publié le 03/12/2026)"
+    url: "https://entreprendre.service-public.gouv.fr/actualites/A19171"
+  - title: "impots.gouv.fr — Les régimes d'imposition à la TVA (dépôt des CA3 au cours du mois qui suit la période, modifié le 21/05/2026)"
+    url: "https://impots.gouv.fr/professionnel/les-regimes-dimposition-la-tva"
   - title: "Bpifrance Création — Plan de trésorerie"
     url: "https://bpifrance-creation.fr/plan-tresorerie"
 ---
@@ -49,6 +56,10 @@ Le plan se découpe en trois blocs. Les montants s'inscrivent **toutes taxes com
 | Hors exploitation | Remboursements d'emprunt, investissements, nouvel emprunt, apport, dividendes | Tableaux d'amortissement, devis signés, décisions d'associés |
 
 Deux oublis reviennent souvent. D'abord **la TVA** : elle est encaissée avec vos ventes mais ne vous appartient pas, et sa sortie doit figurer à sa date de paiement. Ensuite **les échéances fiscales ponctuelles**, comme les acomptes d'impôt sur les sociétés, dont les montants et dates sont détaillés dans notre guide [acompte d'IS](/guides/acompte-is).
+
+### La TVA dans le plan de trésorerie en 2027
+
+Si votre entreprise était au régime simplifié de TVA, cette ligne change de rythme au 1er janvier 2027. L'article 38 de la loi de finances pour 2025 supprime ce régime, fondé sur deux acomptes en juillet et en décembre puis un solde avec la déclaration annuelle CA12. Les entreprises concernées passent au régime réel normal : une déclaration CA3 chaque trimestre si le chiffre d'affaires, majoré des acquisitions taxables, n'excède pas 1 000 000 € l'année civile précédente et 1 100 000 € l'année en cours, chaque mois au-delà. Pour un exercice civil, la dernière CA12, celle de 2026, est à déposer au plus tard le 4 mai 2027, et aucun acompte n'est dû en juillet ni en décembre 2027. Dans votre plan à 12 mois, remplacez donc les acomptes par une sortie de TVA par trimestre ou par mois, dans le mois qui suit la période déclarée, sans oublier le solde 2026 au printemps. Le calendrier de transition et son effet chiffré sont détaillés dans notre guide [régime simplifié TVA](/guides/regime-simplifie-tva).
 
 ## Comment construire un plan de trésorerie sur 13 semaines ?
 
