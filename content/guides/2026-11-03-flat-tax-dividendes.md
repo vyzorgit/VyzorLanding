@@ -4,7 +4,7 @@ seo_title: "Flat tax dividendes 2026 : taux 31,4 %, calcul et exemple"
 description: "Flat tax dividendes en 2026 : PFU de 31,4 % (12,8 % + 18,6 %), calcul pas à pas, comparaison avec le barème et exemple chiffré de dirigeant de PME."
 slug: flat-tax-dividendes
 date: 2026-11-03
-updated: 2026-12-02
+updated: 2026-12-16
 category: Fiscalité
 keyword: "flat tax dividendes"
 tool: fiscal
@@ -24,11 +24,11 @@ faq:
   - q: "Le président de SAS paie-t-il des cotisations sociales sur ses dividendes ?"
     a: "Les dividendes supportent les prélèvements sociaux de 18,6 %. La règle d'intégration dans l'assiette des cotisations sociales au-delà de 10 % du capital vise les dirigeants affiliés au régime des travailleurs indépendants, comme le gérant majoritaire de SARL. Faites valider votre situation par votre expert-comptable."
   - q: "Faut-il se verser des dividendes avant le 31 décembre 2026 ?"
-    a: "Les dividendes sont imposés selon les règles de l'année où vous les percevez. Au 2 décembre 2026, aucune loi de finances pour 2027 n'est promulguée : le Sénat a adopté la première partie du projet le 29 novembre 2026 et doit voter sur l'ensemble le 9 décembre, avant la suite de la navette. Une distribution anticipée retire aussi de la trésorerie à l'entreprise : décidez-la au vu de vos besoins de financement, avec votre expert-comptable."
+    a: "Les dividendes sont imposés selon les règles de l'année où vous les percevez. Au 16 décembre 2026, aucune loi de finances pour 2027 n'est promulguée : le Sénat a adopté le projet le 9 décembre, la commission mixte paritaire a échoué le même jour et le texte est en nouvelle lecture à l'Assemblée nationale. Une distribution anticipée retire aussi de la trésorerie à l'entreprise : décidez-la au vu de vos besoins de financement, avec votre expert-comptable."
   - q: "Une augmentation de la flat tax est-elle votée pour 2027 ?"
-    a: "Non, pas au 2 décembre 2026. Le projet de loi de finances pour 2027 est encore en discussion au Parlement ; tant qu'une loi n'est pas promulguée, la flat tax reste de 31,4 % (12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux)."
+    a: "Non, pas au 16 décembre 2026. Le projet de loi de finances pour 2027 est encore en navette entre l'Assemblée nationale et le Sénat ; tant qu'une loi n'est pas promulguée, la flat tax reste de 31,4 % (12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux)."
 sources:
-  - title: "impots.gouv.fr — Les revenus mobiliers (mise à jour du 08/04/2026, consultée le 02/12/2026)"
+  - title: "impots.gouv.fr — Les revenus mobiliers (mise à jour du 08/04/2026, consultée le 16/12/2026)"
     url: "https://www.impots.gouv.fr/particulier/les-revenus-mobiliers"
   - title: "impots.gouv.fr — J'ai des valeurs mobilières, comment sont-elles imposées ? (mise à jour du 20/03/2026, consultée le 03/11/2026)"
     url: "https://www.impots.gouv.fr/particulier/questions/jai-des-valeurs-mobilieres-comment-sont-elles-imposees"
@@ -50,9 +50,17 @@ sources:
     url: "https://www.senat.fr/scrutin-public/2026/scr2026-209.html"
   - title: "Sénat — Calendrier de la discussion du projet de loi de finances pour 2027 (document du 3 novembre 2026, consulté le 02/12/2026)"
     url: "https://www.senat.fr/ordre-du-jour/files/Calendrier_budgetaire_2027.pdf"
+  - title: "Sénat — Scrutin n° 251 sur l'ensemble du projet de loi de finances pour 2027 (séance du 9 décembre 2026, consulté le 16/12/2026)"
+    url: "https://www.senat.fr/scrutin-public/2026/scr2026-251.html"
+  - title: "Assemblée nationale — Dossier législatif du projet de loi de finances pour 2027 (consulté le 16/12/2026)"
+    url: "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+  - title: "Assemblée nationale — Engagement de la responsabilité du Gouvernement sur la première partie du projet de loi de finances pour 2027 (consulté le 16/12/2026)"
+    url: "https://www.assemblee-nationale.fr/dyn/17/dossiers/Engagement_responsabilite_Gouvernement_premiere_partie_PLF_2027"
+  - title: "Assemblée nationale — Dépôt de 2 motions de censure après engagement de la responsabilité du Gouvernement sur la seconde partie et l'ensemble du projet de loi de finances pour 2027 (consulté le 16/12/2026)"
+    url: "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi"
 ---
 
-Votre société a dégagé un bénéfice, l'impôt sur les sociétés est payé, et vous vous demandez ce qu'il vous restera réellement si vous vous versez des dividendes. La réponse tient en un taux : la flat tax sur les dividendes est de 31,4 % en 2026. Ce guide explique ce taux, le calcul du net, le choix du barème et l'état du budget 2027 au 2 décembre 2026, avec un exemple chiffré de PME.
+Votre société a dégagé un bénéfice, l'impôt sur les sociétés est payé, et vous vous demandez ce qu'il vous restera réellement si vous vous versez des dividendes. La réponse tient en un taux : la flat tax sur les dividendes est de 31,4 % en 2026. Ce guide explique ce taux, le calcul du net, le choix du barème et l'état du budget 2027 au 16 décembre 2026, avec un exemple chiffré de PME.
 
 ## Qu'est-ce que la flat tax sur les dividendes ?
 
@@ -144,22 +152,26 @@ Avec un capital social de 10 000 €, sans prime d'émission ni compte courant, 
 
 ## La flat tax sur les dividendes change-t-elle en 2027 ?
 
-*Mise à jour du 2 décembre 2026.* Le projet de loi de finances pour 2027 a été rejeté en première lecture par l'Assemblée nationale le 4 novembre 2026 (scrutin public n° 9759). Le Sénat l'examine depuis le 20 novembre et a adopté l'ensemble de la première partie, celle des recettes, le 29 novembre 2026, par 194 voix contre 119 (scrutin public n° 209).
+*Mise à jour du 16 décembre 2026.* Le projet de loi de finances pour 2027 a été rejeté en première lecture par l'Assemblée nationale le 4 novembre 2026 (scrutin public n° 9759). Le Sénat l'a adopté sur l'ensemble le 9 décembre 2026, par 188 voix contre 123 (scrutin public n° 251). Le même jour, la commission mixte paritaire, chargée de trouver un texte commun aux deux assemblées, n'est pas parvenue à un accord.
 
-| Étape | Date | Situation au 2 décembre 2026 |
+| Étape | Date | Situation au 16 décembre 2026 |
 |---|---|---|
 | Rejet en première lecture à l'Assemblée nationale | 4 novembre 2026 | Fait |
-| Adoption de la première partie (recettes) par le Sénat | 29 novembre 2026 | Fait |
-| Vote du Sénat sur l'ensemble du projet | 9 décembre 2026 | Prévu |
+| Adoption de l'ensemble du projet par le Sénat | 9 décembre 2026 | Fait (188 voix contre 123) |
+| Commission mixte paritaire | 9 décembre 2026 | Désaccord |
+| Article 49, alinéa 3, sur la première partie (recettes) | 11 décembre 2026 | Deux motions de censure rejetées le 14 décembre |
+| Article 49, alinéa 3, sur la seconde partie et l'ensemble | 14 décembre 2026 | Deux motions de censure discutées le 16 décembre |
 | Texte définitif et promulgation | Non fixé | À venir |
+
+En nouvelle lecture, le gouvernement a engagé sa responsabilité devant l'Assemblée nationale (article 49, alinéa 3, de la Constitution), d'abord sur la première partie, celle des recettes où figure la fiscalité des dividendes.
 
 ### Une augmentation de la flat tax est-elle votée ?
 
-Non. Un vote du Sénat n'est pas une loi : le texte doit encore être adopté dans son ensemble, puis la navette entre les deux assemblées doit aboutir à un texte définitif. En l'état du droit au 2 décembre 2026, la flat tax reste de 31,4 %. Ce guide sera mis à jour à la promulgation de la loi de finances.
+Non. La navette entre les deux assemblées n'est pas terminée : la loi de finances doit encore être adoptée définitivement puis promulguée. En l'état du droit au 16 décembre 2026, la flat tax reste de 31,4 %, soit 12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux. Ce guide sera mis à jour à la promulgation de la loi de finances, au vu du texte publié.
 
 ### Faut-il distribuer avant le 31 décembre 2026 ?
 
-Avancer une distribution n'a de sens que si une hausse visant les dividendes perçus en 2027 est votée. D'ici là, décidez selon trois critères stables : le besoin de trésorerie de l'entreprise, votre tranche d'imposition et l'équilibre entre salaire et dividendes. Pour Ateliers Morel, verser 60 000 € en décembre plutôt qu'en janvier ne change rien à la flat tax de 18 840 € aux taux actuels, mais retire le cash de l'entreprise un mois plus tôt.
+Avancer une distribution n'a de sens que si une hausse visant les dividendes perçus en 2027 est définitivement adoptée, et l'année se termine dans quinze jours. D'ici là, décidez selon trois critères stables : le besoin de trésorerie de l'entreprise, votre tranche d'imposition et l'équilibre entre salaire et dividendes. Pour Ateliers Morel, verser 60 000 € en décembre plutôt qu'en janvier ne change rien à la flat tax de 18 840 € aux taux actuels, mais retire le cash de l'entreprise un mois plus tôt.
 
 ## Salaire ou dividendes : comment arbitrer ?
 
